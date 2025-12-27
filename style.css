@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0c0c16;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+#canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+#instructions {
+  position: fixed;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: #a0a0ff;
+  font-size: 14px;
+  pointer-events: none;
+  text-shadow: 0 0 4px rgba(0,0,0,0.6);
+}
